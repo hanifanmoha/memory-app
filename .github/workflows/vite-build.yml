@@ -38,7 +38,7 @@ jobs:
 
       # Optional: Upload build artifacts (e.g., for deployment purposes)
       - name: Upload Build Artifact
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: build
           path: dist/
